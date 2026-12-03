@@ -1,0 +1,20 @@
+# Customer Churn – EDA Business Insights
+
+### 1. Contract Analysis
+- Month-to-month contracts have the highest churn rate at 42.71%.
+- One-year contracts have a churn rate of 11.27%.
+- Two-year contracts have the lowest churn rate at 2.83%.
+
+### 2. Internet Service Analysis
+- Fiber optic customers have the highest churn rate at 41.89%.
+- DSL customers have a churn rate of 18.96%.
+- Customers without internet service have a churn rate of 7.40%.
+
+### 3. Payment Method Analysis
+- Electronic check users have the highest churn rate at 45.29%.
+- Mailed check users have a churn rate of 19.11%.
+- Automatic bank transfer users have a churn rate of 16.71%.
+- Automatic credit card users have the lowest churn rate at 15.24%.
+
+### Overall Conclusion
+Month-to-month contracts, fiber optic internet service and electronic check payments are associated with higher customer churn rates. These customer groups may need additional attention from the company to improve customer retention.
